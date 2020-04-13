@@ -14,7 +14,7 @@ Vanilla enchantments:
 
 You can add any of the vanilla enchantments from configurationguide.txt to the list.
 
-Run the server once so the configuration can update, and all the vanilla enchantments will be generated.
+Run the server once, so the configuration can update, and all the vanilla enchantments will be generated.
 
 Custom enchantments:
 

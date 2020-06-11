@@ -11,6 +11,15 @@ This is the maven dependency (hosted by GitHub):
   <version>1.0</version>
 </dependency>
 ```
+Authenticate with 
+
+Or Gradle:
+```
+implementation 'software.bigbade:EnchantmentTokensAPI:1.0'
+```
+Authenticate with https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-gradle-for-use-with-github-packages#authenticating-to-github-packages
+NOTE:
+YOU HAVE TO AUTHENTICATE WITH GITHUB PACKAGES.
 
 Obviously another package manager is usable too.
 

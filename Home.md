@@ -1,8 +1,8 @@
 Welcome to the EnchantmentTokens wiki!
 #
-[[Click here for the guide for developers|Developing.md]]
+[[Click here for the guide for developers|Developing]]
 
-[[Click here for the Skript guide|Skript.md]]
+[[Click here for the Skript guide|Skript]]
 
 The rest of this page is for server owners.
 
